@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кем был бы твой питомец во вселенной Средиземья?</title>
+<meta name="description" content="Интерактивный шуточный тест: кем был бы твой питомец во вселенной Властелина колец.">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=w6vxwsiUPIQMpZiQk8IgI9QMbu3HfPNbKicazWTRC58CcMch0ov6xMZmt1tZXeAOEXh8pwxCb95TTVfpVE0XNRRoQ8Pka_RVYcAklOX-ywaYTxvJm7R-du2MnvPv5RhXElfMWwpr7J5-zTLXLRrwqaQQvm3gL2Xa7Hwh9Sq9tWpvBPv9rURCu7CR7wt2g4nfGRNsYVxnZlLfz21AePNrcvuvxItFOnvVwDkIh3IgEoGBkZ_SaGEqwCHZtabncv0PFX0wXUzx8a1tFPsAkPu6vLrqz2yUmBPHAYfbxp1Ys30O2_o6g1gWiaGp4pk7QvD-93wnSsjnYa2X1rJFOgcLgQ" charset="UTF-8"></script><style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+:root{
+  --bg:#0d1411; --bg2:#132019; --paper:#efe6cc; --paper2:#e5d8b6;
+  --gold:#c9a55a; --gold2:#8e6f35; --ink:#20251d; --muted:#a9b3a4;
+  --line:rgba(201,165,90,.24); --card:rgba(255,255,255,.055); --card2:rgba(255,255,255,.09);
+  --green:#6f8f6e; --red:#8e5746; --shadow:0 24px 70px rgba(0,0,0,.38);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:#f6f0df;background:
+    radial-gradient(circle at 15% 10%,rgba(120,145,91,.14),transparent 28%),
+    radial-gradient(circle at 85% 80%,rgba(141,93,57,.12),transparent 30%),
+    linear-gradient(150deg,var(--bg),#0b100e 45%,#101913);
+  min-height:100vh;font-family:Inter,system-ui,sans-serif;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E");
+}
+.shell{width:min(1120px,calc(100% - 32px));margin:0 auto;position:relative}
+header{
+  display:flex;align-items:center;justify-content:space-between;padding:26px 0;
+  border-bottom:1px solid var(--line);gap:20px
+}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:700}
+.ring{width:34px;height:34px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 18px rgba(201,165,90,.22) inset}
+.ring:after{content:"✦";color:var(--gold);font-size:13px}
+.mini{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:78px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:700}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;margin:0}
+h1{font-size:clamp(48px,7vw,86px);line-height:.91;letter-spacing:-.03em;margin-top:14px}
+.lead{font-size:18px;line-height:1.7;color:#c8d0c4;max-width:650px;margin:24px 0 32px}
+.cta{
+  border:0;background:linear-gradient(135deg,#d6b76f,#b68d45);color:#1a1d16;
+  padding:15px 22px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;
+  box-shadow:0 8px 28px rgba(201,165,90,.18);transition:.2s
+}
+.cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.ghost{background:transparent;color:#eadfca;border:1px solid var(--line);box-shadow:none}
+.hero-art{position:relative;height:390px;display:grid;place-items:center}
+.mapdisc{
+  width:330px;height:330px;border-radius:50%;
+  background:
+   radial-gradient(circle at 40% 38%,rgba(239,230,204,.24),transparent 28%),
+   radial-gradient(circle,rgba(201,165,90,.10),rgba(10,14,11,.1) 64%),
+   repeating-radial-gradient(circle at 50% 50%,transparent 0 23px,rgba(201,165,90,.12) 24px 25px);
+  border:1px solid rgba(201,165,90,.4);position:relative;box-shadow:var(--shadow)
+}
+.mapdisc:before,.mapdisc:after{content:"";position:absolute;border:1px solid rgba(201,165,90,.33);border-radius:50%;inset:32px}
+.mapdisc:after{inset:70px;border-style:dashed}
+.pet-orbit{position:absolute;font-size:40px;filter:drop-shadow(0 10px 16px rgba(0,0,0,.4))}
+.p1{top:16px;left:142px}.p2{right:-12px;top:130px}.p3{right:45px;bottom:4px}.p4{left:30px;bottom:20px}.p5{left:-20px;top:128px}
+.center-mark{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-family:"Cormorant Garamond",serif;color:var(--paper);font-size:20px}
+.panel{margin:18px 0 70px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden}
+.panel-head{padding:24px 28px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px;background:rgba(0,0,0,.12)}
+.progress-wrap{flex:1;max-width:420px}
+.progress-meta{display:flex;justify-content:space-between;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:8px}
+.progress{height:7px;background:rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
+.progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:.35s}
+.stage{padding:38px 28px 34px;min-height:540px}
+.question-kicker{font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin-bottom:9px}
+.question{font-family:"Cormorant Garamond",serif;font-size:clamp(31px,4vw,48px);line-height:1.05;max-width:860px;margin-bottom:28px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.answer{
+  width:100%;text-align:left;padding:18px 18px;border-radius:16px;border:1px solid rgba(201,165,90,.16);
+  background:rgba(255,255,255,.045);color:#eee8d9;cursor:pointer;display:flex;gap:14px;align-items:flex-start;
+  transition:.18s;font:500 15px/1.5 Inter,sans-serif
+}
+.answer:hover{background:rgba(201,165,90,.10);border-color:rgba(201,165,90,.48);transform:translateY(-1px)}
+.answer .letter{flex:0 0 30px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(201,165,90,.4);color:var(--gold);font-weight:800;font-size:12px}
+.pet-grid{grid-template-columns:repeat(5,1fr)}
+.pet-card{min-height:175px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.pet-card .emoji{font-size:46px}.pet-card strong{font-family:"Cormorant Garamond";font-size:25px}.pet-card span:last-child{font-size:12px;color:var(--muted)}
+.backrow{display:flex;justify-content:space-between;align-items:center;padding-top:20px;gap:12px}
+.text-btn{background:none;border:0;color:#b7c1b2;cursor:pointer;padding:8px 0;font-weight:600}
+.result{padding:0}
+.result-hero{
+  min-height:330px;padding:42px;display:grid;grid-template-columns:220px 1fr;gap:34px;align-items:center;
+  background:
+    radial-gradient(circle at 10% 20%,rgba(201,165,90,.18),transparent 35%),
+    linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.01));
+  border-bottom:1px solid var(--line)
+}
+.sigils{width:190px;height:190px;border-radius:50%;border:1px solid rgba(201,165,90,.55);display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(201,165,90,.10),transparent 65%);font-size:80px}
+.sigils:before,.sigils:after{content:"";position:absolute;inset:12px;border-radius:50%;border:1px dashed rgba(201,165,90,.25)}
+.sigils:after{inset:-11px;border-style:solid;opacity:.35}
+.result-title{font-size:62px;line-height:.95}
+.result-sub{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.result-copy{font-size:17px;line-height:1.65;color:#d5dacc;max-width:740px;margin:18px 0}
+.result-body{padding:30px 42px 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px}
+.info-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:rgba(255,255,255,.035)}
+.info-card h3{font-size:25px;margin-bottom:12px}.info-card p{color:#c7cec2;line-height:1.6;margin:0}
+.traits{display:grid;gap:13px}
+.trait-line{display:grid;grid-template-columns:125px 1fr 34px;gap:10px;align-items:center;font-size:12px;color:#cbd2c7}
+.bar{height:7px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}.bar span{height:100%;display:block;background:linear-gradient(90deg,#7c925f,var(--gold));border-radius:99px}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.disclaimer{font-size:11px;color:#839085;line-height:1.5;margin-top:18px}
+.hidden{display:none!important}
+.fade{animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+footer{padding:12px 0 34px;color:#7f8d81;font-size:12px;text-align:center}
+@media(max-width:820px){
+ .hero{grid-template-columns:1fr;padding-top:48px}.hero-art{height:280px}.mapdisc{width:250px;height:250px}.pet-orbit{font-size:34px}.p1{left:105px}.pet-grid{grid-template-columns:1fr 1fr}.answers{grid-template-columns:1fr}
+ .result-hero{grid-template-columns:1fr;text-align:center}.sigils{margin:auto}.result-body{grid-template-columns:1fr}.result-title{font-size:50px}
+}
+@media(max-width:520px){.shell{width:min(100% - 20px,1120px)}header{padding:18px 0}.hero{padding:42px 4px 26px}.hero-art{display:none}.panel{border-radius:20px}.panel-head,.stage{padding-left:18px;padding-right:18px}.pet-grid{grid-template-columns:1fr}.pet-card{min-height:115px}.result-hero,.result-body{padding:28px 20px}.result-title{font-size:43px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+  <div class="brand"><span class="ring"></span><span>Хроники домашних героев</span></div>
+  <div class="mini">шуточный тест • 5 питомцев • 1 судьба</div>
+</header>
+
+<section class="hero" id="intro">
+  <div>
+    <div class="eyebrow">Тест из Средиземья</div>
+    <h1>Кем был бы<br>твой питомец?</h1>
+    <p class="lead">Десять вопросов о характере, привычках и маленьких странностях — и мы определим, кто скрывается под шерстью: Сэм, Леголас, Гэндальф, Саурон или кто-то ещё.</p>
+    <button class="cta" onclick="startQuiz()">Начать путешествие →</button>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="mapdisc">
+      <div class="pet-orbit p1">🐶</div><div class="pet-orbit p2">🐱</div><div class="pet-orbit p3">🐀</div><div class="pet-orbit p4">🐹</div><div class="pet-orbit p5">🐰</div>
+      <div class="center-mark">ОДИН ПИТОМЕЦ<br>ОДНА СУДЬБА</div>
+    </div>
+  </div>
+</section>
+
+<section class="panel hidden" id="quiz">
+  <div class="panel-head">
+    <div>
+      <div class="mini" id="petLabel">Выбор спутника</div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-meta"><span id="progressText">Начало пути</span><span id="progressNum">0 / 10</span></div>
+      <div class="progress"><span id="progressBar"></span></div>
+    </div>
+  </div>
+  <div class="stage fade" id="stage"></div>
+</section>
+<footer>Фанатский неофициальный тест. Создан ради улыбки и любви к питомцам.</footer>
+</div>
+
+<script>
+const pets = {
+ dog:{label:"Собака",emoji:"🐶",questions:[
+["Как твоя собака встречает тебя дома?",["Так, будто ты вернулся с войны и тебя не было десять лет.","Радуется, но сохраняет достоинство.","Сначала приносит игрушку. Потом вспоминает, что надо поздороваться.","Просто подходит и садится рядом. Главное — ты вернулся.","Лает, прыгает, бегает кругами. Праздник официально начался.","Смотрит так, будто это ты должен объяснить, где был."]],
+["Как она ведёт себя на прогулке?",["Идёт рядом и внимательно следит за тобой.","Исследует каждый куст. Мир огромен, нельзя терять время.","Держит под контролем всю территорию.","Постоянно ищет новых друзей.","Несётся вперёд так, будто впереди решающая битва.","Двигается спокойно и уверенно. Остальные сами уступят дорогу."]],
+["Что происходит, если рядом появляется другая собака?",["Сначала наблюдает и оценивает ситуацию.","«Друг! Новый друг!»","Встаёт между тобой и незнакомцем. На всякий случай.","Предпочитает сохранить дипломатический нейтралитет.","Готова немедленно выяснить, кто здесь главный.","Может подружиться, но только если другая собака прошла проверку."]],
+["Как собака относится к еде?",["Еда — приятная часть жизни, но не главная.","Услышала слово «вкусняшка» из другой комнаты.","Съела свою порцию и проверила чужие миски.","Смотрит на тебя во время ужина так, будто не ела несколько недель.","Может выполнять сложнейшие команды ради одного кусочка.","Есть любимое лакомство, которое имеет почти сакральный статус."]],
+["Какой у неё главный талант?",["Верность.","Бесконечный оптимизм.","Смелость.","Скорость и ловкость.","Умение принимать самостоятельные решения. Иногда слишком самостоятельные.","Выглядеть внушительно даже в самой нелепой ситуации."]],
+["Что произойдёт, если дома появится подозрительный шум?",["Подойдёт к тебе и будет ждать дальнейших указаний.","Побежит проверять первой.","Встанет на защиту дома.","Начнёт лаять, но из безопасной позиции.","Скорее всего, шум создала она сама.","Будет молча смотреть в сторону источника угрозы, пока всем вокруг не станет немного неуютно."]],
+["Как собака относится к незнакомым людям?",["Дружелюбно, если хозяин рядом.","Все люди потенциально прекрасны.","Сначала нужно заслужить доверие.","Вежливо, но с дистанцией.","Может сразу решить, нравится ей человек или нет.","Игнорирует незнакомцев, если они не представляют интереса."]],
+["Что происходит, если ты зовёшь её домой с прогулки?",["Возвращается сразу.","Возвращается, но сначала завершает важное исследование куста.","Делает большой круг и возвращается.","Смотрит на тебя. Потом на парк. Потом снова на тебя.","«Домой? Я не знакома с этой командой».","Возвращается, когда считает миссию выполненной."]],
+["Какая фраза лучше всего описывает её характер?",["«Я всегда рядом».","«А что мы будем делать сегодня?»","«Никто не тронет моих людей».","«Нам срочно нужно куда-нибудь бежать».","«У меня есть свой план».","«Спокойствие. Я всё контролирую»."]],
+["Как собака ведёт себя, когда понимает, что виновата?",["Пытается помириться.","Приносит игрушку. Возможно, это поможет.","Сохраняет достоинство и ждёт, когда ситуация забудется.","Делает максимально невинные глаза.","Искренне не понимает, почему ты называешь произошедшее проблемой.","Просто уходит. Разговор окончен."]]
+], direct:["Sam","Pippin","Aragorn","Legolas","Gimli","Gandalf"]},
+
+ cat:{label:"Кошка",emoji:"🐱",questions:[
+["Как твой кот обычно входит в комнату?",["Спокойно и величественно. Все должны заметить его появление.","Врывается на максимальной скорости, сносит что-нибудь и исчезает.","Сначала долго наблюдает из дверного проёма.","Возникает совершенно бесшумно. Ты не понимаешь, откуда он взялся.","Входит только тогда, когда там появляется еда.","Не входит. Сидит на пороге и требует, чтобы пришли к нему."]],
+["Что происходит, когда ты открываешь новую пачку корма?",["Кот терпеливо ждёт. Он знает: его всё равно обслужат.","Начинает громко давать инструкции персоналу.","Пытается засунуть голову в упаковку раньше тебя.","Делает вид, что еда его совершенно не интересует. Через минуту миска пуста.","С подозрением нюхает: «Что это за новая магия?»","Смотрит на пачку так, будто наконец нашёл то, что искал всю жизнь."]],
+["Как твой кот относится к гостям?",["Выходит познакомиться и принимает поклонение.","Исчезает. Возможно, переезжает в другое измерение.","Наблюдает издалека и принимает решение, достойны ли они доверия.","Немедленно садится к тому человеку, который меньше всех любит кошек.","Проводит досмотр сумок.","Гости? Это теперь его гости."]],
+["Что происходит ночью?",["Спит рядом и охраняет тебя.","Начинает путешествие через всю квартиру.","Проводит тайный совет с неизвестными силами в коридоре.","Сбрасывает один предмет. Ждёт. Сбрасывает второй.","Просыпается в 4:37 и объявляет начало завтрака.","Сидит в темноте и смотрит на тебя. Просто смотрит."]],
+["Какая игрушка ему нравится больше всего?",["Удочка — достойный противник.","Мячик — его нужно преследовать до самого Мордора.","Коробка от игрушки.","Любая вещь, которую нельзя трогать.","Одна конкретная старая игрушка, которую нельзя выбрасывать ни при каких обстоятельствах.","Игрушки для слабых. Он охотится на твои ноги."]],
+["Как кот реагирует, если ты закрыл дверь?",["Ждёт. Когда-нибудь ты осознаешь ошибку.","Требует открыть немедленно.","Пытается открыть самостоятельно.","Уходит искать другой путь.","Кричит так, будто между вами возвели стены Мордора.","Через минуту каким-то образом уже находится по другую сторону."]],
+["Что лучше всего описывает отношения кота с другими животными?",["Он прирождённый лидер.","Всем предлагает дружить. Иногда слишком настойчиво.","Соблюдает нейтралитет, пока не нарушены его границы.","Предпочитает действовать в одиночку.","В доме может быть только один властелин.","Создаёт неожиданные союзы."]],
+["Как кот ведёт себя, когда натворил что-нибудь?",["Смотрит прямо в глаза. Он не видит здесь проблемы.","Убегает быстрее, чем ты успеваешь понять, что произошло.","Искренне изображает удивление.","Переводит подозрение на другого питомца.","Садится рядом с местом преступления и изучает последствия.","Возвращается через пять минут и делает это снова."]],
+["Какой характер у твоего кота?",["Мудрый, спокойный, немного загадочный.","Весёлый, общительный и слегка хаотичный.","Независимый, наблюдательный и осторожный.","Гордый, уверенный и харизматичный.","Очень настойчивый. Если чего-то захотел — получит.","Нежный с близкими, но готов защищать свою территорию."]],
+["Выбери фразу, которая могла бы быть девизом твоего кота",["«Всё происходит именно тогда, когда я решил».","«А что будет, если это столкнуть?»","«Никому нельзя доверять. Особенно пылесосу».","«Это мой дом. Вы здесь просто живёте».","«Моя миска. Моя!»","«Я маленький, но это ещё ничего не значит»."]]
+], direct:["Gandalf","Pippin","Aragorn","Galadriel","Gollum","Gimli"]},
+
+ rabbit:{label:"Кролик",emoji:"🐰",questions:[
+["Что делает твой кролик, когда дверца вольера открывается?",["Сразу выбегает исследовать территорию.","Сначала выглядывает и оценивает обстановку.","Выходит только после того, как убедится, что всё безопасно.","Не выходит. Дома и так прекрасно.","Выбегает, делает несколько кругов и начинает прыгать от радости.","Направляется туда, куда ему обычно нельзя."]],
+["Как он реагирует на любимое лакомство?",["Немедленно прибегает. Это чрезвычайная ситуация.","Берёт спокойно и с достоинством.","Встаёт на задние лапы и требует продолжения банкета.","Хватает и уносит в укромное место.","Сначала проверяет, не дадут ли что-нибудь получше.","Смотрит на лакомство так, будто это древний артефакт, предназначенный лично ему."]],
+["Как кролик относится к человеку?",["Любит быть рядом и сам приходит за вниманием.","Общается, когда сам этого хочет.","Может долго лежать рядом и наслаждаться спокойствием.","Использует человека как препятствие, трамплин или часть полосы препятствий.","Игнорирует. У него свои дела.","Требует поглаживаний, а потом внезапно решает, что аудиенция окончена."]],
+["В комнате появился новый предмет. Что произойдёт?",["Его немедленно нужно понюхать.","Кролик осторожно обойдёт его несколько раз.","Попытается залезть сверху.","Проверит, можно ли это погрызть.","Полностью проигнорирует.","Решит, что предмет стоит не там, и попытается его передвинуть."]],
+["Что кролик чаще всего делает дома?",["Исследует всё вокруг.","Отдыхает в любимом месте.","Перестраивает пространство под себя.","Копает. Даже если копать там объективно нечего.","Носится по комнате и делает бинки.","Методично проверяет имущество человека на пригодность к поеданию."]],
+["Как он относится к другим животным или кроликам?",["Любит компанию и быстро проявляет интерес.","Сначала осторожничает, потом может подружиться.","Предпочитает одного особенно близкого друга.","Считает себя главным.","Держит дистанцию и наблюдает.","У него нет компании, поэтому своим Братством он считает человека."]],
+["Как кролик реагирует на запрет?",["Соглашается и переключается.","Отходит, но выглядит глубоко оскорблённым.","Через пять минут пробует ещё раз.","Ищет обходной путь.","Ждёт, пока человек отвернётся.","Запоминает это место как особенно интересное."]],
+["Что происходит, если ты переставил его вещи?",["Ничего. Он быстро адаптируется.","Некоторое время внимательно изучает изменения.","Сам возвращает всё примерно туда, где было.","Выражает явное недовольство.","Начинает перестановку уже по собственному проекту.","Смотрит на тебя так, будто ты разрушил Ривенделл."]],
+["Что лучше всего описывает характер твоего кролика?",["Любопытный и общительный.","Спокойный и рассудительный.","Нежный и привязанный к своим.","Гордый и независимый.","Активный и немного хаотичный.","Настойчивый и очень хорошо знает, чего хочет."]],
+["Какой девиз подошёл бы ему лучше всего?",["«А что находится за этой дверью?»","«Сначала всё обдумаем».","«Главное — чтобы свои были рядом».","«Это мой дом. Я здесь решаю».","«Жизнь слишком коротка, чтобы не делать бинки».","«Если это нельзя грызть, зачем вы вообще принесли это домой?»"]]
+], direct:["Pippin","Gandalf","Sam","Aragorn","Legolas","Sauron"]},
+
+ hamster:{label:"Хомячок",emoji:"🐹",questions:[
+["Что делает твой хомячок, когда просыпается?",["Первым делом проверяет миску. Приоритеты должны быть расставлены правильно.","Немедленно отправляется исследовать территорию.","Сидит несколько секунд и внимательно наблюдает за происходящим.","Идёт проверять свои запасы. Всё ли на месте?","Бежит в колесо. Время терять нельзя.","Выглядывает из домика и решает, стоит ли вообще сегодня выходить."]],
+["Что происходит, когда ты даёшь ему любимое лакомство?",["Съедает сразу. Жизнь слишком коротка.","Берёт и спокойно уносит в домик.","Набивает защёчные мешки до состояния «это вообще законно?».","Прячет лакомство в секретный запас.","Проверяет, нельзя ли получить ещё одно.","Смотрит на него так, будто наконец вернул себе древний артефакт."]],
+["Как хомячок относится к человеку?",["Сам идёт на руки и любит общение.","Контактирует, если находится в подходящем настроении.","Спокойно сидит на руках и наблюдает за миром.","Использует человека как лестницу для исследования новых территорий.","Подходит, если подозревает наличие еды.","Игнорирует. У него собственное королевство и важные дела."]],
+["В клетке появился новый предмет. Что дальше?",["Нужно немедленно понюхать и исследовать.","Сначала осторожно посмотреть издалека.","Попытаться залезть наверх.","Проверить, можно ли это погрызть.","Попробовать передвинуть или утащить часть в домик.","Игнорировать. Если вещь останется здесь завтра — тогда и поговорим."]],
+["Как он относится к своему домику?",["Это просто место для сна.","Регулярно перестраивает интерьер.","Несёт туда всё, что может пригодиться.","Хранит внутри стратегический запас еды на несколько поколений вперёд.","Очень не любит, когда кто-то вмешивается в его интерьер.","Практически не выходит. Великие приключения прекрасно проходят и дома."]],
+["Что лучше всего описывает его ночную жизнь?",["Спокойно занимается своими делами.","Исследует каждый сантиметр территории.","Бежит в колесе так, будто его преследуют назгулы.","Переносит еду из одного тайника в другой. Причины засекречены.","Пытается понять, нельзя ли выбраться наружу.","Ты не знаешь. Но утром почему-то всё находится не там, где было вечером."]],
+["Что происходит, если хомячку что-то запрещают?",["Соглашается и переключается на другое занятие.","Немного возмущается, но отступает.","Пробует ещё раз через пять минут.","Ищет другой путь.","Ждёт, пока человек отвернётся.","Запрет? Интересно. Теперь это его главная жизненная цель."]],
+["Как он относится к запасам еды?",["Почти ничего не запасает.","Оставляет немного на потом. Разумный подход.","Регулярно переносит еду в домик.","Создаёт несколько независимых хранилищ на случай экономического кризиса.","Проверяет запасы каждый день.","Если ты нашёл его склад, значит, где-то существует ещё один."]],
+["Что происходит во время прогулки вне клетки?",["Держится рядом с человеком.","Исследует территорию, но периодически возвращается.","Пытается забраться куда-нибудь повыше.","Ищет укромные места.","Движется вперёд с такой скоростью, будто получил секретное задание.","Исчезает. Через несколько минут начинается поисковая операция всего Братства."]],
+["Какой девиз лучше всего подошёл бы твоему хомячку?",["«Главное — хороший ужин и спокойная жизнь».","«А что находится вот там?»","«Сначала подумаем».","«Это нужно сохранить на потом».","«Нет такой преграды, которую нельзя обойти».","«Моё. Всё моё»."]]
+], weighted:true},
+
+ rat:{label:"Крыска",emoji:"🐀",questions:[
+["Что твоя крыска делает, когда дверца клетки открывается?",["Сразу бежит исследовать мир.","Сначала выглядывает и оценивает обстановку.","Забирается на тебя. Ты — самый надёжный транспорт.","Ищет, что можно унести в домик.","Проверяет, не появилось ли чего-нибудь съедобного.","Делает вид, что выходить не собирается. Через секунду её уже нигде нет.","Не выходит. Внешний мир переоценён — дома безопаснее."]],
+["Как она относится к еде?",["Еда — это прекрасно. Особенно если её много.","Берёт кусочек и спокойно ест рядом.","Хватает лакомство и немедленно уносит в тайное место.","Прячет запас на потом. И ещё один запас. И ещё немного.","Может попытаться отобрать еду у соседа.","Есть один особенный кусочек, который она будет защищать как сокровище."]],
+["Как крыска ведёт себя с человеком?",["Постоянно ищет общения и внимания.","Любит сидеть рядом, но без лишней суеты.","Забирается на плечо и отправляется вместе с тобой по делам.","Приходит только тогда, когда сама решила.","Внимательно наблюдает и будто изучает твои привычки.","Использует тебя как лестницу, диван и источник еды одновременно.","Игнорирует. У неё сегодня другие дела."]],
+["Что происходит, если в комнате появляется новый предмет?",["Его нужно немедленно исследовать.","Сначала обойти вокруг несколько раз.","Попробовать залезть сверху.","Проверить, нельзя ли оторвать от него кусочек.","Попытаться утащить что-нибудь внутрь домика.","Новый предмет? Отличное место для тайной базы.","Игнорирует. Если предмет захочет познакомиться — пусть подходит сам."]],
+["Как она ладит с другими крысами?",["Всем рада и любит компанию.","Обычно спокойна и легко уживается с другими.","Любит быть главным организатором происходящего.","Может спорить за лучшие места и ресурсы.","Предпочитает сначала наблюдать, а потом вступать во взаимодействие.","У неё есть один особенный друг, с которым она почти неразлучна.","У неё нет компании — она единственная крыска в доме."]],
+["Какая у неё главная суперспособность?",["Любопытство.","Сообразительность.","Ловкость.","Умение находить еду там, где её вроде бы не было.","Настойчивость.","Способность исчезать в квартире, находясь буквально в метре от тебя."]],
+["Как она реагирует на запрет?",["Соглашается. «Хорошо, сюда нельзя — поняла».","Хорошо, попробуем что-нибудь другое.","Смотрит на тебя и будто анализирует ситуацию.","Повторяет попытку с другой стороны.","Ждёт, пока ты отвернёшься.","Удвояет усилия.","Какой запрет?"]],
+["Что твоя крыска чаще всего таскает в домик?",["Салфетки и бумагу. Нужно строить.","Только действительно необходимые вещи.","Всё мягкое.","Еду. Много еды.","Предметы, о которых ты даже не подозревал, что их можно унести.","Одну конкретную любимую вещь."]],
+["Как она ведёт себя, если что-то пошло не по плану?",["Быстро переключается на новое приключение.","Останавливается и ищет другой способ.","Продолжает пробовать, пока не получится.","Призывает на помощь сородичей.","Начинает действовать ещё хитрее.","Делает вид, что именно так всё и планировалось."]],
+["Какой девиз лучше всего подошёл бы твоей крыске?",["«А что там?»","«Для начала всё обдумаем».","«Мы найдём путь».","«Это пригодится. Несём домой».","«Если очень хочется — способ найдётся».","«Моё. Моё сокровище»."]]
+], weighted:true}
+};
+
+const results={
+Sam:{name:"Сэм Гэмджи",icon:"🌿",tag:"Верность • уют • свои рядом",desc:"Главное — близкие, надёжность и ощущение дома. Такой питомец не обязательно самый громкий герой, зато в нужный момент именно он окажется рядом.",super:"Безусловная преданность и талант создавать ощущение дома.",traits:[["Верность",95],["Любопытство",52],["Независимость",30],["Хаос",24]]},
+Pippin:{name:"Пиппин",icon:"🍎",tag:"Любопытство • оптимизм • приключения",desc:"Мир существует для того, чтобы его исследовать. Новая коробка, запах, дверь или лужа — всё потенциально начало великого путешествия.",super:"Находить приключения там, где их никто не планировал.",traits:[["Любопытство",97],["Общительность",86],["Осторожность",25],["Хаос",82]]},
+Aragorn:{name:"Арагорн",icon:"⚔️",tag:"Уверенность • лидерство • защита",desc:"Спокойный, уверенный и надёжный герой. Не обязан демонстрировать силу каждую минуту — обычно и так понятно, кто здесь способен взять ситуацию под контроль.",super:"Внушать чувство безопасности одним присутствием.",traits:[["Уверенность",94],["Верность",86],["Лидерство",91],["Хаос",20]]},
+Legolas:{name:"Леголас",icon:"🏹",tag:"Скорость • ловкость • грация",desc:"Пока остальные только заметили цель, этот герой уже рассчитал траекторию. Прыжки, скорость и внезапные перемещения — практически отдельный вид магии.",super:"Телепортироваться туда, куда секунду назад было физически невозможно попасть.",traits:[["Скорость",98],["Ловкость",96],["Любопытство",74],["Спокойствие",31]]},
+Gimli:{name:"Гимли",icon:"🪓",tag:"Смелость • характер • самооценка",desc:"Размер — условность. Внутренне этот питомец минимум втрое крупнее себя и вполне готов защищать территорию, игрушку или собственное мнение.",super:"Быть значительно больше в собственном представлении.",traits:[["Смелость",96],["Упрямство",91],["Нежность",63],["Осторожность",24]]},
+Gandalf:{name:"Гэндальф",icon:"✨",tag:"Мудрость • наблюдение • достоинство",desc:"Он уже всё понял. Пока остальные суетятся, этот герой наблюдает, анализирует и принимает решения в удобное для себя время.",super:"Одним взглядом заставить хозяина переосмыслить свои решения.",traits:[["Мудрость",97],["Спокойствие",91],["Независимость",73],["Хаос",12]]},
+Galadriel:{name:"Галадриэль",icon:"🌙",tag:"Грация • харизма • аристократия",desc:"Ей не нужно ничего делать, чтобы изменить атмосферу комнаты. Красота, достоинство и лёгкое ощущение, что аудиенция уже началась.",super:"Осуждение без единого звука.",traits:[["Харизма",98],["Грация",96],["Независимость",82],["Суета",8]]},
+Gollum:{name:"Голлум",icon:"💍",tag:"Сокровища • еда • «моё»",desc:"У него есть Прелесть. Возможно, это лакомство, игрушка или вещь, ценность которой понятна только ему. Попытка забрать её — смелое решение.",super:"Превращать обычный кусочек еды в артефакт вселенской ценности.",traits:[["Собственничество",97],["Пищевой интерес",94],["Настойчивость",79],["Щедрость",15]]},
+Sauron:{name:"Саурон",icon:"👁️",tag:"Стратегия • территория • великий план",desc:"У этого питомца есть план. Закрытая дверь, заграждение или человеческое «нельзя» — не запрет, а новая инженерная задача.",super:"Обнаружить единственное слабое место в защите комнаты.",traits:[["Стратегия",96],["Настойчивость",98],["Независимость",89],["Послушание",9]]},
+Bilbo:{name:"Бильбо",icon:"🏡",tag:"Дом • комфорт • личное пространство",desc:"Приключения прекрасны, особенно если их можно избежать. Дома уютно, знакомо и есть всё необходимое для достойной жизни.",super:"Отказаться от великого путешествия, потому что дома слишком хорошо.",traits:[["Домоседство",98],["Спокойствие",88],["Независимость",78],["Риск",12]]},
+Frodo:{name:"Фродо",icon:"🗺️",tag:"Преданность • осторожность • путь",desc:"Он может сомневаться в начале, но рядом со своими способен пройти очень далеко. Не самый шумный герой — зато удивительно стойкий.",super:"Сначала сомневаться, а потом всё-таки отправиться в приключение.",traits:[["Верность",92],["Стойкость",88],["Осторожность",68],["Хаос",18]]},
+Merry:{name:"Мерри",icon:"🍻",tag:"Компания • веселье • сомнительные идеи",desc:"Главный специалист по хорошему настроению и коллективным решениям, которые в момент принятия казались абсолютно разумными.",super:"Убедить друга, что это была отличная идея.",traits:[["Общительность",96],["Оптимизм",92],["Любопытство",84],["Осторожность",20]]},
+Elrond:{name:"Элронд",icon:"🍃",tag:"Интеллект • дистанция • спокойствие",desc:"Умный, серьёзный и слегка уставший от происходящего вокруг. Не избегает мира — просто предпочитает наблюдать его с безопасного расстояния.",super:"Смотреть так, будто происходящее требует созыва Совета.",traits:[["Интеллект",96],["Спокойствие",89],["Дистанция",81],["Суета",9]]}
+};
+
+// Map each answer for weighted species to one archetype.
+// This makes every click contribute to a behavioral profile instead of treating letters as fixed characters.
+const weightedMap = {
+ rat:[
+ ["Pippin","Gandalf","Aragorn","Sam","Gollum","Legolas","Bilbo"],
+ ["Pippin","Sam","Gollum","Sam","Sauron","Gollum"],
+ ["Merry","Sam","Aragorn","Bilbo","Gandalf","Legolas","Elrond"],
+ ["Pippin","Gandalf","Legolas","Sauron","Sam","Bilbo","Elrond"],
+ ["Merry","Sam","Aragorn","Gimli","Gandalf","Frodo","Bilbo"],
+ ["Pippin","Gandalf","Legolas","Gollum","Sauron","Legolas"],
+ ["Sam","Pippin","Gandalf","Sauron","Sauron","Sauron","Sauron"],
+ ["Sam","Sam","Bilbo","Gollum","Sauron","Gollum"],
+ ["Pippin","Gandalf","Aragorn","Merry","Sauron","Bilbo"],
+ ["Pippin","Gandalf","Aragorn","Sam","Sauron","Gollum"]
+ ],
+ hamster:[
+ ["Sam","Pippin","Gandalf","Sam","Legolas","Bilbo"],
+ ["Pippin","Sam","Gollum","Sam","Gollum","Gollum"],
+ ["Merry","Bilbo","Gandalf","Legolas","Gollum","Bilbo"],
+ ["Pippin","Gandalf","Legolas","Gimli","Sam","Bilbo"],
+ ["Bilbo","Sam","Sam","Sam","Gimli","Bilbo"],
+ ["Gandalf","Pippin","Legolas","Sam","Sauron","Sauron"],
+ ["Sam","Gimli","Sauron","Sauron","Sauron","Sauron"],
+ ["Bilbo","Sam","Sam","Sam","Gollum","Gollum"],
+ ["Frodo","Pippin","Legolas","Bilbo","Legolas","Sauron"],
+ ["Bilbo","Pippin","Gandalf","Sam","Sauron","Gollum"]
+ ]
+};
+
+let state={pet:null,index:-1,answers:[],scores:{}};
+
+function startQuiz(){
+ document.getElementById("intro").classList.add("hidden");
+ document.getElementById("quiz").classList.remove("hidden");
+ state={pet:null,index:-1,answers:[],scores:{}};
+ renderPetChoice();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderPetChoice(){
+ setProgress(0,"Выбор спутника");
+ document.getElementById("petLabel").textContent="Первый вопрос";
+ const stage=document.getElementById("stage");
+ stage.innerHTML=`<div class="question-kicker">Кто отправится в Средиземье?</div>
+ <div class="question">Кто живёт у тебя дома?</div>
+ <div class="answers pet-grid">
+ ${[
+ ["dog","A","🐶","Собака","Верный спутник"],
+ ["cat","B","🐱","Кошка","Хозяин территории"],
+ ["rat","C","🐀","Крыска","Маленький стратег"],
+ ["hamster","D","🐹","Хомячок","Хранитель запасов"],
+ ["rabbit","E","🐰","Кролик","Повелитель бинки"]
+ ].map(x=>`<button class="answer pet-card" onclick="choosePet('${x[0]}')"><span class="letter">${x[1]}</span><span class="emoji">${x[2]}</span><strong>${x[3]}</strong><span>${x[4]}</span></button>`).join("")}
+ </div>`;
+}
+function choosePet(p){
+ state.pet=p; state.index=0; state.answers=[]; state.scores={};
+ document.getElementById("petLabel").textContent=pets[p].emoji+" "+pets[p].label;
+ renderQuestion();
+}
+function renderQuestion(){
+ const p=pets[state.pet], q=p.questions[state.index];
+ setProgress(state.index,`Вопрос ${state.index+1}`);
+ const letters="ABCDEFG";
+ document.getElementById("stage").innerHTML=`
+ <div class="question-kicker">${p.emoji} ${p.label} · вопрос ${state.index+1} из ${p.questions.length}</div>
+ <div class="question">${q[0]}</div>
+ <div class="answers">${q[1].map((a,i)=>`<button class="answer" onclick="answer(${i})"><span class="letter">${letters[i]}</span><span>${a}</span></button>`).join("")}</div>
+ <div class="backrow"><button class="text-btn" onclick="goBack()">← Назад</button><span class="mini">Выбери то, что похоже больше всего</span></div>`;
+}
+function answer(i){
+ const p=pets[state.pet];
+ state.answers[state.index]=i;
+ state.index++;
+ if(state.index>=p.questions.length) showResult(); else renderQuestion();
+}
+function goBack(){
+ if(state.index===0){state.pet=null;state.index=-1;state.answers=[];renderPetChoice();return;}
+ state.index--;state.answers=state.answers.slice(0,state.index);renderQuestion();
+}
+function setProgress(n,label){
+ const pct=Math.round((n/10)*100);
+ document.getElementById("progressBar").style.width=pct+"%";
+ document.getElementById("progressText").textContent=label;
+ document.getElementById("progressNum").textContent=`${n} / 10`;
+}
+function calculateResult(){
+ const p=pets[state.pet];
+ const counts={};
+ if(p.weighted){
+   weightedMap[state.pet].forEach((map,qi)=>{
+     const char=map[state.answers[qi]];
+     counts[char]=(counts[char]||0)+1;
+   });
+ } else {
+   p.direct.forEach(c=>counts[c]=0);
+   state.answers.forEach(i=>{ const c=p.direct[i]; counts[c]=(counts[c]||0)+1; });
+ }
+ // Optional special tie outcomes from supplied scenarios
+ const entries=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+ const top=entries[0], second=entries[1];
+ if(top && second && top[1]===second[1]){
+   const pair=[top[0],second[0]].sort().join("+");
+   const specials={
+     dog:{"Pippin+Sam":"Frodo","Aragorn+Sam":"Aragorn","Legolas+Pippin":"Merry","Gandalf+Aragorn":"Elrond","Gandalf+Gimli":"Sauron"},
+     cat:{"Galadriel+Gandalf":"Elrond","Gimli+Pippin":"Merry","Aragorn+Galadriel":"Legolas","Galadriel+Gollum":"Sauron"},
+     rabbit:{"Gandalf+Sam":"Bilbo","Legolas+Pippin":"Pippin","Aragorn+Sauron":"Sauron","Legolas+Sauron":"Sauron"}
+   };
+   if(specials[state.pet] && specials[state.pet][pair]) return specials[state.pet][pair];
+ }
+ // deterministic tie-breaker: the character connected to the final answer among tied leaders
+ const leaders=entries.filter(x=>x[1]===top[1]).map(x=>x[0]);
+ if(leaders.length>1){
+   let lastChar;
+   if(p.weighted) lastChar=weightedMap[state.pet][state.answers.length-1][state.answers.at(-1)];
+   else lastChar=p.direct[state.answers.at(-1)];
+   if(leaders.includes(lastChar)) return lastChar;
+ }
+ return top[0];
+}
+function showResult(){
+ setProgress(10,"Путь завершён");
+ const key=calculateResult(), r=results[key], p=pets[state.pet];
+ document.getElementById("stage").innerHTML=`
+ <div class="result fade">
+  <div class="result-hero">
+   <div class="sigils">${r.icon}</div>
+   <div>
+    <div class="result-sub">${p.emoji} ${p.label} · твой результат</div>
+    <h2 class="result-title">${r.name}</h2>
+    <div class="mini" style="margin-top:10px;color:#c9a55a">${r.tag}</div>
+    <p class="result-copy">${r.desc}</p>
+   </div>
+  </div>
+  <div class="result-body">
+   <div>
+    <div class="info-card">
+     <h3>Твоя суперспособность</h3>
+     <p>${r.super}</p>
+    </div>
+    <div class="result-actions">
+      <button class="cta" onclick="restartSame()">Пройти ещё раз →</button>
+      <button class="cta ghost" onclick="startQuiz()">Выбрать другого питомца</button>
+      <button class="cta ghost" onclick="shareResult('${key}')">Поделиться результатом</button>
+    </div>
+    <div class="disclaimer">Результат шуточный и основан на выбранных поведенческих признаках. Характер каждого питомца индивидуален — даже если дома явно живёт Саурон.</div>
+   </div>
+   <div class="info-card">
+    <h3>Профиль героя</h3>
+    <div class="traits">${r.traits.map(t=>`<div class="trait-line"><span>${t[0]}</span><div class="bar"><span style="width:${t[1]}%"></span></div><b>${t[1]}</b></div>`).join("")}</div>
+   </div>
+  </div>
+ </div>`;
+ document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function restartSame(){state.index=0;state.answers=[];state.scores={};renderQuestion();}
+async function shareResult(key){
+ const r=results[key];
+ const text=`Мой питомец во вселенной Средиземья — ${r.name}! ${r.super}`;
+ try{
+   if(navigator.share) await navigator.share({title:"Кем был бы мой питомец?",text});
+   else{await navigator.clipboard.writeText(text); alert("Результат скопирован в буфер обмена!");}
+ }catch(e){}
+}
+</script>
+</body>
+</html>
